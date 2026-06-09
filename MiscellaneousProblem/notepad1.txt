@@ -1,0 +1,13 @@
+Date    EmployID    ProductName  Region  Price   Qty
+11/12/2025 E01 ProductA North 123 2
+11/02/2024 E02 ProductB West 234 4
+14/07/2023 E03 ProductC East 56 6
+10/05/2020 E04 ProductD South 78 7
+23/05/2021 E05 ProductE East 45 9
+30/06/2023 E06 ProductA North 90 1
+11/12/2020 E01 ProductD North 123 2
+11/02/2025 E02 ProductC West 234 4
+14/07/2024 E03 ProductB East 56 6
+10/05/2023 E04 ProductE South 78 7
+23/08/2025 E05 ProductA East 45 9
+30/06/2022 E06 ProductD North 90 1
