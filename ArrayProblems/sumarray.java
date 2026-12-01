@@ -9,4 +9,4 @@ public class sumarray
       }
        System.out.printf("Total of array elements: %d%n", total);
       }
-    }
+}
